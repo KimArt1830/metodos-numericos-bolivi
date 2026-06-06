@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Métodos Numéricos - Desafío Crisis",
+  "description": "Simulación interactiva de abastecimiento, precios, vaciado de reservas y conflictos sociales utilizando métodos numéricos avanzados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
